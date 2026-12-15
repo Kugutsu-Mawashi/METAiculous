@@ -27,3 +27,8 @@
 .stream-heading>div{flex:1;min-width:0}
 .stream-heading p:not(.eyebrow){max-width:none;white-space:nowrap}
 @media(max-width:1050px){.stream-heading p:not(.eyebrow){white-space:normal}}
+
+/* Tiermaker uploads use the wide 15:7 game-banner format */
+.image-chip{width:150px;height:70px;flex:0 0 150px;overflow:hidden}
+.image-chip img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:15/7}
+@media(max-width:750px){.image-chip{width:120px;height:56px;flex-basis:120px}}
