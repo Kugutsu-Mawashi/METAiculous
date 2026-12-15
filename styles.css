@@ -17,3 +17,13 @@
 .stream-social i{margin-left:auto;color:#bb554d;font-style:normal;font-size:16px}
 @media(max-width:850px){.stream-layout{grid-template-columns:1fr}.stream-socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.stream-social{min-height:70px}}
 @media(max-width:480px){.stream-socials{grid-template-columns:1fr}.stream-social{min-height:64px}}
+
+/* Align the social rail exactly with the video, not its caption */
+.stream-layout{align-items:stretch}
+.stream-main{display:flex;min-width:0}
+.stream-main .stream-frame{width:100%}
+.stream-socials{height:100%;align-self:stretch}
+.stream-heading{align-items:center}
+.stream-heading>div{flex:1;min-width:0}
+.stream-heading p:not(.eyebrow){max-width:none;white-space:nowrap}
+@media(max-width:1050px){.stream-heading p:not(.eyebrow){white-space:normal}}
