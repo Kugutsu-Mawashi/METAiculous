@@ -1,0 +1,1 @@
+(()=>{const globe=document.querySelector('.globe-sphere');if(!globe)return;const sync=()=>{const now=new Date(),seconds=(now.getUTCHours()*3600+now.getUTCMinutes()*60+now.getUTCSeconds());const sinceNinePm=((seconds-21*3600)+86400)%86400;globe.style.animationDelay='-'+sinceNinePm+'s'};sync();setInterval(sync,60000)})();
