@@ -62,3 +62,5 @@
 .globe-sphere svg{width:100%;height:100%;display:block}
 @media(max-width:750px){.hero-emblem{min-height:410px;margin-top:18px}.hero-emblem>img{width:min(118%,430px);margin-left:-10%}.hero-globe{left:60%;top:38%;width:125%;max-width:480px;opacity:.72}}
 @media(prefers-reduced-motion:reduce){.globe-sphere{animation:none}}
+
+/* Deployment refresh: homepage globe composition refinement */
