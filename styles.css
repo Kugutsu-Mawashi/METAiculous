@@ -64,3 +64,10 @@
 @media(prefers-reduced-motion:reduce){.globe-sphere{animation:none}}
 
 /* Deployment refresh: homepage globe composition refinement */
+
+/* Natural Earth 3D globe composition */
+.hero-emblem{position:relative;z-index:1;isolation:isolate;overflow:visible;min-height:620px;display:flex;align-items:center;justify-content:center}
+.hero-emblem>img{position:relative;z-index:3;width:min(125%,690px);max-width:none;height:auto;object-fit:contain;margin-left:-12%;filter:drop-shadow(0 0 22px rgba(150,40,40,.2))}
+.hero-globe{position:absolute;z-index:2;left:61%;top:37%;width:min(145%,780px);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;opacity:.83;filter:drop-shadow(0 0 28px rgba(139,71,55,.2))}
+#earthCanvas{display:block;width:100%;height:100%}
+@media(max-width:750px){.hero-emblem{min-height:440px;margin-top:18px}.hero-emblem>img{width:min(128%,470px);margin-left:-14%}.hero-globe{left:63%;top:36%;width:135%;max-width:520px;opacity:.77}}
