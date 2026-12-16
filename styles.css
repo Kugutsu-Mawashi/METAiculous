@@ -32,3 +32,13 @@
 .image-chip{width:150px;height:70px;flex:0 0 150px;overflow:hidden}
 .image-chip img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:15/7}
 @media(max-width:750px){.image-chip{width:120px;height:56px;flex-basis:120px}}
+
+/* Slow UTC-anchored antique globe behind the METAiculous emblem */
+.hero:before,.hero:after{display:none}
+.hero-globe{position:absolute;z-index:0;right:5%;top:50%;width:min(54vw,650px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;opacity:.42;filter:drop-shadow(0 0 28px rgba(139,71,55,.12))}
+.globe-sphere{width:100%;height:100%;border-radius:50%;overflow:hidden;animation:globe-daily-turn 86400s linear infinite;transform-style:preserve-3d}
+.globe-sphere svg{width:100%;height:100%;display:block}
+@keyframes globe-daily-turn{from{transform:rotateY(0deg)}to{transform:rotateY(-360deg)}}
+.hero>div:first-child,.hero-emblem{position:relative;z-index:1}
+@media(max-width:750px){.hero-globe{width:min(88vw,440px);right:-9%;top:65%;opacity:.34}}
+@media(prefers-reduced-motion:reduce){.globe-sphere{animation:none}}
