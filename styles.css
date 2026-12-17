@@ -104,3 +104,6 @@
 .tiermaker-feature .published-heading{margin:22px 0 15px}
 .tiermaker-feature #publicTierBoard .tier-row{grid-template-columns:210px 1fr}
 @media(max-width:650px){.tiermaker-feature{padding:20px}.tiermaker-feature>.tier-public{padding-top:18px}.tiermaker-feature #publicTierBoard .tier-row{grid-template-columns:125px 1fr}}
+
+/* Improve contrast for descriptions in the public ranking */
+#publicTierBoard .public-tier-desc{color:#000!important}
