@@ -95,3 +95,12 @@
 .login-status{width:100%;color:#e5a29a;font:11px var(--mono)}.login-status[hidden]{display:none!important}
 .tier-public [hidden],#launchMaker[hidden]{display:none!important}
 @media(max-width:650px){.tier-public{padding:15px}.tier-public .admin-access form{width:100%}.tier-public .admin-access input{min-width:0;flex:1}.published-heading{align-items:flex-start;flex-direction:column}.public-tier-row{grid-template-columns:125px 1fr}.public-tier-drop{min-height:95px}.public-tier-row .image-chip{width:70px;height:70px}}
+
+/* Tiermaker: one unified Workshop section with the live published list */
+.tiermaker-feature{display:block;padding:34px;grid-template-columns:1fr}
+.tiermaker-intro{max-width:760px}
+.tiermaker-intro h3{margin-bottom:10px}
+.tiermaker-feature>.tier-public{margin:28px 0 0;padding:24px 0 0;border:0;border-top:1px solid #40352d;background:transparent}
+.tiermaker-feature .published-heading{margin:22px 0 15px}
+.tiermaker-feature #publicTierBoard .tier-row{grid-template-columns:210px 1fr}
+@media(max-width:650px){.tiermaker-feature{padding:20px}.tiermaker-feature>.tier-public{padding-top:18px}.tiermaker-feature #publicTierBoard .tier-row{grid-template-columns:125px 1fr}}
