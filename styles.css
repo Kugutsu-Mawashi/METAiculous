@@ -107,3 +107,30 @@
 
 /* Improve contrast for descriptions in the public ranking */
 #publicTierBoard .public-tier-desc{color:#000!important}
+
+/* METAiculous mod archive */
+.mods-section{position:relative;margin:110px 0 0;padding:0 0 30px}
+.mods-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px;padding-bottom:22px;border-bottom:1px solid #40352d}
+.mods-heading h2{margin:0 0 12px}.mods-heading>div>p:last-child{max-width:620px;color:#a99b8d;line-height:1.7}
+.mods-mark{font:100px/1 var(--display);color:#783b35;opacity:.55;text-shadow:0 0 30px #6d1717}
+.mods-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.mod-card{display:grid;grid-template-columns:minmax(260px,36%) 1fr;overflow:hidden;background:linear-gradient(135deg,#191513,#0e0d0c 68%);border:1px solid #514138;box-shadow:0 14px 38px rgba(0,0,0,.28);position:relative}
+.mod-card:before{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgba(192,110,86,.12)}
+.mod-art{position:relative;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:24px;background:radial-gradient(ellipse at 50% 60%,rgba(113,30,27,.35),transparent 58%),linear-gradient(145deg,#171413,#080808);text-align:center}
+.mod-art:before,.mod-art:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(161,72,58,.28);border-radius:50%;transform:rotate(-25deg) scaleY(.55)}
+.mod-art:after{width:145px;height:145px;border-color:rgba(161,72,58,.18);transform:rotate(35deg) scaleY(.72)}
+.mod-art-kicker,.mod-art-foot{position:absolute;left:20px;right:20px;color:#9d796b;font:8px var(--mono);letter-spacing:2px}
+.mod-art-kicker{top:18px}.mod-art-foot{bottom:17px}
+.mod-art-symbol{z-index:1;color:#a84a42;font-size:54px;line-height:1;margin-bottom:12px;text-shadow:0 0 24px rgba(190,40,35,.35)}
+.mod-art strong,.mod-art em{z-index:1;color:#e8dfd2;font:600 25px var(--display);letter-spacing:2px}
+.mod-art em{color:#a94b43;font-size:17px;font-style:normal;margin-top:7px}
+.mod-art-playrooms{background:radial-gradient(ellipse at 55% 65%,rgba(129,51,27,.32),transparent 58%),linear-gradient(145deg,#171311,#080808)}
+.mod-content{padding:26px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.mod-copy .eyebrow{margin-bottom:12px;color:#b77866}.mod-copy h3{font:600 26px var(--display);color:#e7ded2;margin:0 0 12px}
+.mod-copy>p:last-child{max-width:780px;color:#b6aaa0;line-height:1.7;margin:0}
+.mod-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding-top:18px;border-top:1px solid #3d312b}
+.mod-platform{padding:7px 10px;border:1px solid #493a32;color:#b6a99b;font:8px var(--mono);letter-spacing:1px}
+.mod-link{margin-left:auto;display:inline-flex;align-items:center;gap:16px;padding:11px 15px;border:1px solid #98473f;background:linear-gradient(180deg,#421d1c,#2b1514);color:#e8cfc3;font:9px var(--mono);letter-spacing:1px;text-decoration:none;transition:background .2s,border-color .2s}
+.mod-link:hover{background:#5b2421;border-color:#c16a5c}.mod-link span{font-size:16px;color:#d36c5d}
+@media(max-width:760px){.mods-section{margin-top:75px}.mod-card{grid-template-columns:1fr}.mod-art{min-height:190px}.mod-content{padding:22px}.mods-mark{font-size:70px}}
+@media(max-width:480px){.mod-meta{align-items:flex-start}.mod-link{width:100%;justify-content:space-between;margin:8px 0 0}.mods-heading{align-items:flex-start}}
