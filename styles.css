@@ -134,3 +134,35 @@
 .mod-link:hover{background:#5b2421;border-color:#c16a5c}.mod-link span{font-size:16px;color:#d36c5d}
 @media(max-width:760px){.mods-section{margin-top:75px}.mod-card{grid-template-columns:1fr}.mod-art{min-height:190px}.mod-content{padding:22px}.mods-mark{font-size:70px}}
 @media(max-width:480px){.mod-meta{align-items:flex-start}.mod-link{width:100%;justify-content:space-between;margin:8px 0 0}.mods-heading{align-items:flex-start}}
+
+/* Steam-inspired mod panels, styled for METAiculous */
+.mods-grid{gap:24px}
+.mod-card{grid-template-columns:minmax(260px,40%) 1fr;min-height:220px;border-radius:9px;background:linear-gradient(115deg,#211d1b 0%,#171514 45%,#11100f 100%);border:1px solid #51443c;box-shadow:0 12px 34px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.035)}
+.mod-card:before{inset:5px;border:1px solid rgba(210,177,151,.055);border-radius:5px}
+.mod-media{padding:14px 0 12px 14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.mod-art{min-height:0;height:auto;aspect-ratio:2.05/1;padding:18px 12px;background-color:#080808;background-image:radial-gradient(ellipse at 70% 75%,rgba(122,47,36,.48),transparent 48%),linear-gradient(130deg,#030303 0%,#17110f 52%,#080706 100%);border-radius:5px}
+.mod-art:before{width:72%;height:130%;border-color:rgba(176,91,69,.26);right:-12%;left:auto;top:-14%;transform:rotate(-25deg) scaleY(.65)}
+.mod-art:after{width:58%;height:110%;right:-3%;left:auto;top:-5%;border-color:rgba(176,91,69,.2);transform:rotate(28deg) scaleY(.75)}
+.mod-art-kicker,.mod-art-foot{font-size:7px;letter-spacing:1.6px;left:13px;right:13px}
+.mod-art-kicker{top:11px}.mod-art-foot{bottom:10px}
+.mod-art-title{z-index:1;display:flex;flex-direction:column;align-items:flex-start;align-self:flex-start;margin-top:12px;text-align:left}
+.mod-art strong,.mod-art em{font-size:clamp(15px,2vw,24px);letter-spacing:1px;text-shadow:0 2px 5px #000}
+.mod-art em{font-size:clamp(12px,1.4vw,17px);margin-top:3px}
+.mod-art-symbol{display:none}
+.mod-art-playrooms{background-image:radial-gradient(ellipse at 72% 65%,rgba(141,66,30,.45),transparent 47%),linear-gradient(130deg,#050505 0%,#1d1511 55%,#080706 100%)}
+.mod-platforms{display:flex;align-items:center;gap:10px;padding:0 6px;color:#b9b9b9;min-height:34px}
+.platform-icon{font-family:Arial,sans-serif;font-size:27px;line-height:1;color:#c3c3c3}
+.windows-icon{font-size:30px}.obs-icon{font-size:26px}
+.platform-divider{height:25px;width:1px;background:#51443c}
+.platform-caption{margin-left:auto;color:#84766d;font:7px var(--mono);letter-spacing:1px}
+.mod-content{position:relative;padding:23px 28px 18px 20px;gap:18px;min-width:0}
+.mod-steam-mark{position:absolute;right:18px;top:13px;color:#8f8580;font:29px/1 Arial,sans-serif;opacity:.65}
+.mod-copy{padding-right:35px}
+.mod-copy .eyebrow{font-size:8px;letter-spacing:1.4px;margin-bottom:8px}
+.mod-copy h3{font-size:clamp(20px,2vw,27px);margin:0 0 9px}
+.mod-copy>p:last-child{font-size:14px;line-height:1.55;max-width:650px}
+.mod-meta{justify-content:flex-end;border:0;padding:0;margin-top:auto}
+.mod-link{border-radius:5px;padding:10px 15px;font:600 14px var(--display);letter-spacing:.2px;text-transform:none;min-width:205px;justify-content:space-between;background:linear-gradient(180deg,#4a211e,#2a1514);box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.mod-link span{font:18px Arial,sans-serif}
+@media(max-width:760px){.mod-card{grid-template-columns:1fr}.mod-media{padding:14px 14px 0}.mod-art{aspect-ratio:2.5/1;min-height:130px}.mod-content{padding:18px 20px 16px}.mod-copy{padding-right:30px}.mod-meta{justify-content:flex-start}.mod-link{width:100%}}
+@media(max-width:480px){.mod-art{aspect-ratio:2/1}.platform-caption{font-size:6px}}
