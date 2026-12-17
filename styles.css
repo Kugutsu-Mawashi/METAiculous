@@ -82,3 +82,16 @@
 @media(max-width:750px){.hero-emblem{width:min(100%,390px);min-height:0;margin:30px auto 0}.hero-emblem>img{width:100%;max-width:none;margin:0}.hero-globe{inset:0;width:100%;height:100%;left:0;top:0;opacity:.68}}
 
 .admin-access{display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:14px 0;border-bottom:1px solid #40352d;color:#b7a797;font:9px var(--mono);letter-spacing:1px}.admin-access form{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.admin-access strong{color:#c58c72;margin-right:8px}.admin-access input{background:#171311;border:1px solid #5a4639;color:#eee;padding:10px;min-width:190px}.admin-access button{background:#381a1a;border:1px solid #75433b;color:#eee;padding:10px 14px;font:9px var(--mono);cursor:pointer}.admin-access[hidden],[data-admin][hidden]{display:none!important}.tier-name:read-only,.tier-desc:read-only{outline:none;cursor:default}@media(max-width:650px){.admin-access form{justify-content:flex-start}.admin-access input{min-width:0;flex:1}}
+
+/* Public Tiermaker view and main-page administrator access */
+.tier-public{margin-top:26px;padding:28px;background:#100e0d;border:1px solid #40352d}
+.tier-public .admin-access{justify-content:flex-start}.tier-public .admin-access form{justify-content:flex-start}
+.tier-public .admin-access input{min-width:190px}
+.published-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:25px 0 15px}
+.published-heading h3{font:600 22px var(--display);letter-spacing:1px;color:#e5d7c4}
+.published-heading button,.tier-public .admin-access button{background:#381a1a;border:1px solid #75433b;color:#eee;padding:10px 14px;font:9px var(--mono);cursor:pointer}
+.public-empty{color:#9b8e7d;padding:25px 0}.public-tier-name{font-size:17px}.public-tier-desc{margin:0;font-size:12px;font-weight:650}
+.public-tier-drop{cursor:default}.public-tier-row .image-chip{cursor:default}
+.login-status{width:100%;color:#e5a29a;font:11px var(--mono)}.login-status[hidden]{display:none!important}
+.tier-public [hidden],#launchMaker[hidden]{display:none!important}
+@media(max-width:650px){.tier-public{padding:15px}.tier-public .admin-access form{width:100%}.tier-public .admin-access input{min-width:0;flex:1}.published-heading{align-items:flex-start;flex-direction:column}.public-tier-row{grid-template-columns:125px 1fr}.public-tier-drop{min-height:95px}.public-tier-row .image-chip{width:70px;height:70px}}
