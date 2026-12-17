@@ -166,3 +166,10 @@
 .mod-link span{font:18px Arial,sans-serif}
 @media(max-width:760px){.mod-card{grid-template-columns:1fr}.mod-media{padding:14px 14px 0}.mod-art{aspect-ratio:2.5/1;min-height:130px}.mod-content{padding:18px 20px 16px}.mod-copy{padding-right:30px}.mod-meta{justify-content:flex-start}.mod-link{width:100%}}
 @media(max-width:480px){.mod-art{aspect-ratio:2/1}.platform-caption{font-size:6px}}
+
+/* Keep the Mod Archive inside the Workshop panel system */
+#tools .mods-section{margin:34px 0 0;padding:30px;background:linear-gradient(135deg,#171412,#100f0e);border:1px solid #40352d;box-shadow:inset 0 0 0 5px rgba(255,255,255,.012)}
+#tools .mods-heading{margin-bottom:24px}
+#tools .mods-mark{font-size:76px}
+#tools .mod-card{background:linear-gradient(115deg,#211d1b 0%,#171514 45%,#11100f 100%)}
+@media(max-width:760px){#tools .mods-section{margin-top:25px;padding:18px}#tools .mods-mark{font-size:54px}}
