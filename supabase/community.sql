@@ -21,9 +21,30 @@ on public.member_profiles for select to authenticated
 using (auth.uid() = user_id);
 
 drop policy if exists "Public profiles are visible" on public.member_profiles;
-create policy "Public profiles are visible"
-on public.member_profiles for select to anon, authenticated
-using (profile_public = true);
+-- Public profile data is exposed only through a safe function below; Discord IDs
+-- and account identifiers are never included in public profile responses.
+
+create or replace function public.get_public_member_profile(p_username text)
+returns table (
+  username text,
+  avatar_url text,
+  bio text,
+  created_at timestamptz
+)
+language sql
+security definer
+set search_path = public
+stable
+as $
+  select p.username, p.avatar_url, p.bio, p.created_at
+  from public.member_profiles p
+  where p.profile_public = true
+    and lower(p.username) = lower(p_username)
+  limit 1;
+$;
+
+revoke all on function public.get_public_member_profile(text) from public;
+grant execute on function public.get_public_member_profile(text) to anon, authenticated;
 
 drop policy if exists "Members can create their own profile" on public.member_profiles;
 create policy "Members can create their own profile"
