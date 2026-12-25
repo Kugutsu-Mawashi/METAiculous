@@ -35,13 +35,13 @@ language sql
 security definer
 set search_path = public
 stable
-as $
+as $$
   select p.username, p.avatar_url, p.bio, p.created_at
   from public.member_profiles p
   where p.profile_public = true
     and lower(p.username) = lower(p_username)
   limit 1;
-$;
+$$;
 
 revoke all on function public.get_public_member_profile(text) from public;
 grant execute on function public.get_public_member_profile(text) to anon, authenticated;
