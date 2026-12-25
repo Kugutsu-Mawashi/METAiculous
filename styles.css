@@ -195,3 +195,28 @@
 header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 #stream,#tools,#mods,#about{scroll-margin-top:112px}
 .published-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* Consistent framed section containers across the four main site areas */
+#stream.section-container,
+#about.section-container,
+#tools .workshop-section{
+  margin:34px 9vw 0;
+  padding:30px;
+  border:1px solid #40352d;
+  background:linear-gradient(135deg,#171412,#100f0e);
+  box-shadow:inset 0 0 0 5px rgba(255,255,255,.012);
+  position:relative;
+}
+#stream.section-container{padding:30px}
+#stream.section-container .stream-footnote{margin-bottom:0}
+#tools .workshop-section{margin-top:0}
+#tools .workshop-section>h2{margin-bottom:28px}
+#tools .workshop-section .tiermaker-feature{margin:0}
+#tools .mods-section{margin:34px 9vw 0}
+#about.section-container{padding:30px;margin-bottom:34px}
+#about.section-container h2{margin-bottom:25px}
+#about.section-container p:last-child{max-width:760px}
+@media(max-width:750px){
+  #stream.section-container,#about.section-container,#tools .workshop-section{margin:22px 18px 0;padding:20px}
+  #tools .mods-section{margin:22px 18px 0}
+}
