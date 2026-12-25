@@ -212,7 +212,7 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backd
 #tools .workshop-section{margin-top:0}
 #tools .workshop-section>h2{margin-bottom:28px}
 #tools .workshop-section .tiermaker-feature{margin:0}
-#tools .mods-section{margin:34px 9vw 0}
+#tools .mods-section{margin:34px 0 0}
 #about.section-container{padding:30px;margin-bottom:34px}
 #about.section-container h2{margin-bottom:25px}
 #about.section-container p:last-child{max-width:760px}
