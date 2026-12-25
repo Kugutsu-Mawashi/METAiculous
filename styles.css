@@ -198,8 +198,7 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backd
 
 /* Consistent framed section containers across the four main site areas */
 #stream.section-container,
-#about.section-container,
-#tools .workshop-section{
+#about.section-container{
   margin:34px 9vw 0;
   padding:30px;
   border:1px solid #40352d;
@@ -209,14 +208,17 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backd
 }
 #stream.section-container{padding:30px}
 #stream.section-container .stream-footnote{margin-bottom:0}
-#tools .workshop-section{margin-top:0}
-#tools .workshop-section>h2{margin-bottom:28px}
-#tools .workshop-section .tiermaker-feature{margin:0}
-#tools .mods-section{margin:34px 0 0}
 #about.section-container{padding:30px;margin-bottom:34px}
 #about.section-container h2{margin-bottom:25px}
 #about.section-container p:last-child{max-width:760px}
+#tools .tiermaker-feature{margin:0 9vw;padding:34px;background:linear-gradient(120deg,rgba(30,24,21,.96),rgba(14,13,13,.96));border:1px solid #4a3b32}
+#tools .workshop-heading{padding:0 0 22px;margin:0 0 26px;border-bottom:1px solid #40352d}
+#tools .workshop-heading .eyebrow{margin-top:0}
+#tools .workshop-heading h2{margin:12px 0 0}
+#tools .mods-section{margin:34px 0 0}
 @media(max-width:750px){
-  #stream.section-container,#about.section-container,#tools .workshop-section{margin:22px 18px 0;padding:20px}
-  #tools .mods-section{margin:22px 18px 0}
+  #stream.section-container,#about.section-container{margin:22px 18px 0;padding:20px}
+  #tools .tiermaker-feature{margin:0 18px;padding:20px}
+  #tools .workshop-heading{padding-bottom:18px;margin-bottom:18px}
+  #tools .mods-section{margin:22px 0 0}
 }
