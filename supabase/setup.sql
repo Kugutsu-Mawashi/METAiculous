@@ -27,3 +27,15 @@ drop policy if exists "admin image update" on storage.objects;
 create policy "admin image update" on storage.objects for update to authenticated using(bucket_id='tiermaker-images' and (storage.foldername(name))[1]=auth.uid()::text) with check(bucket_id='tiermaker-images' and (storage.foldername(name))[1]=auth.uid()::text);
 drop policy if exists "admin image delete" on storage.objects;
 create policy "admin image delete" on storage.objects for delete to authenticated using(bucket_id='tiermaker-images' and (storage.foldername(name))[1]=auth.uid()::text);
+
+-- Bootstrap the METAiculous administrator after creating this email in
+-- Supabase Authentication > Users. This creates an empty editable ranking.
+insert into public.tiermaker_state (id, user_id, draft, published)
+select
+  'main',
+  u.id,
+  '{"title":"My Horror Game Tier List","tiers":[],"images":[]}'::jsonb,
+  null
+from auth.users u
+where lower(u.email) = lower('spoof.meta@proton.me')
+on conflict (id) do nothing;
