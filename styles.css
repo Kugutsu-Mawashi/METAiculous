@@ -225,3 +225,21 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backd
 
 /* The Workshop heading divider is the single divider above the official list */
 #tools .tiermaker-feature>.tier-public:first-of-type{border-top:0;padding-top:0;margin-top:0}
+
+/* Steam game search picker inside the Tiermaker editor */
+.game-search-panel{margin:12px 0 20px;padding:18px;background:#100e0d;border:1px solid #514138}
+.game-search-panel[hidden]{display:none!important}
+.game-search-panel>label{display:block;margin-bottom:9px;color:#b7a797;font:9px var(--mono);letter-spacing:1.5px}
+.game-search-panel>input{width:100%;max-width:620px;padding:13px 14px;background:#171311;border:1px solid #5a4639;color:#eee;font:13px var(--body);outline:none}
+.game-search-panel>input:focus{border-color:#b44c45}
+#gameSearchStatus{margin:10px 0 0;color:#9b8e7d;font:10px var(--mono);line-height:1.6}
+.game-search-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.game-search-result{display:flex;align-items:center;gap:12px;min-width:0;padding:9px;text-align:left;background:#191513;border:1px solid #40352d;color:#e6ddcf;cursor:pointer}
+.game-search-result:hover{border-color:#9e4942;background:#211816}
+.game-search-result:disabled{opacity:.65;cursor:default}
+.game-search-result>img{width:48px;height:62px;flex:0 0 48px;object-fit:cover;background:#090909}
+.game-search-info{display:flex;flex:1;min-width:0;flex-direction:column;gap:5px}
+.game-search-info strong{font:600 12px var(--display);line-height:1.35}
+.game-search-info small{color:#9b8e7d;font:8px var(--mono);letter-spacing:.7px}
+.game-search-add{color:#d18b7b;font:9px var(--mono);white-space:nowrap}
+@media(max-width:650px){.game-search-results{grid-template-columns:1fr}.game-search-panel{padding:13px}.game-search-result>img{width:42px;height:56px;flex-basis:42px}}
